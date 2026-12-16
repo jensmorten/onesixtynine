@@ -312,9 +312,9 @@ for parti, farge in colors.items():
                     forecast_upper_df_eom[parti],
                     color=farge, alpha=0.08)
 
-for parti, prosent in val_resultat.items():
-    ax.text(val_dato, prosent, "*", color=colors[parti], fontsize=20,
-            ha="center", va="center", zorder=6)
+#for parti, prosent in val_resultat.items():
+#    ax.text(val_dato, prosent, "*", color=colors[parti], fontsize=20,
+#            ha="center", va="center", zorder=6)
 
 if ml_opt:
     indikator_tekst = "ML-optimert estimat"
@@ -344,9 +344,9 @@ for spine in ["top", "right", "bottom", "left"]:
 ax.tick_params(axis="x", which="major", length=6, width=1.2, color="black", labelsize=12)
 ax.tick_params(axis="y", which="major", length=6, width=1.2, color="black", labelsize=12)
 
-ax.text(pd.Timestamp("2025-09-08"), 30, "* Valresultat 2025:",
-        fontsize=10, ha="center", va="bottom",  color='gray',
-        bbox=dict(facecolor="white"))
+#ax.text(pd.Timestamp("2025-09-08"), 30, "* Valresultat 2025:",
+#        fontsize=10, ha="center", va="bottom",  color='gray',
+#        bbox=dict(facecolor="white"))
 
 
 plt.tight_layout()
